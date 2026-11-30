@@ -1,6 +1,5 @@
 # Empório da Música — Customer Service Agent
 
-[![CI](https://github.com/alexmabud/emporio-musica-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/alexmabud/emporio-musica-agent/actions/workflows/ci.yml)
 
 A text-message customer service agent for *Empório da Música*, a fictional musical instrument store in
 Campo Grande/MS. It answers in Brazilian Portuguese, looks up live store data (prices, stock, promotions,
@@ -15,7 +14,7 @@ The three deliverables of the brief and where each one is.
 
 | # | Deliverable (from the brief) | Where it is |
 |---|---|---|
-| 1 | Public repository with real commit history | The [commit history](https://github.com/alexmabud/emporio-musica-agent/commits/main) on GitHub: incremental commits that follow the slices of work. |
+| 1 | Public repository with real commit history | The [commit history](https://github.com/alexmabud/desafios-tecnicos/commits/main) on GitHub: incremental commits that follow the slices of work. |
 | 2 | README: setup, technical decisions, known limitations and what to do with more time, use of AI coding assistants | Setup: [Quick start](#quick-start). Decisions: [Technical decisions](#technical-decisions). Limitations: [Known limitations](#known-limitations) and [With more time](#with-more-time). AI: [Use of AI coding assistants](#use-of-ai-coding-assistants). |
 | 3 | 3 to 5 example conversations, at least one non-trivial | [`examples/`](examples/): 5 conversations generated from the real run of the agent, not edited (see [Example conversations](#example-conversations)). Non-trivial ones: a live lookup behind the identity check (02), rules applied in code (03) and a policy case escalated to a person (05). |
 
@@ -91,8 +90,8 @@ Gemini by default, so that key is all you need. The first run builds the SQLite 
 **With `make` (Linux/macOS/WSL):**
 
 ```bash
-git clone https://github.com/alexmabud/emporio-musica-agent.git
-cd emporio-musica-agent
+git clone https://github.com/alexmabud/desafios-tecnicos.git
+cd desafios-tecnicos/emporio-musica-agent
 cp .env.example .env          # then fill in GOOGLE_API_KEY (Gemini is already the default model)
 make install                  # venv + dependencies (+ pytest and ruff)
 make ui                       # Streamlit chat at http://localhost:8501

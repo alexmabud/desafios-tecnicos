@@ -1,6 +1,5 @@
 # Empório da Música — Agente de Atendimento ao Cliente
 
-[![CI](https://github.com/alexmabud/emporio-musica-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/alexmabud/emporio-musica-agent/actions/workflows/ci.yml)
 
 > 🇬🇧 **English version:** [README.md](README.md). Este arquivo é a tradução para o português do Brasil; em
 > caso de divergência, vale o original em inglês.
@@ -18,7 +17,7 @@ Os três entregáveis do enunciado e onde está cada um.
 
 | # | Entregável (do enunciado) | Onde está |
 |---|---|---|
-| 1 | Repositório público com histórico de commits real | O [histórico de commits](https://github.com/alexmabud/emporio-musica-agent/commits/main) no GitHub: commits incrementais que seguem as etapas de trabalho. |
+| 1 | Repositório público com histórico de commits real | O [histórico de commits](https://github.com/alexmabud/desafios-tecnicos/commits/main) no GitHub: commits incrementais que seguem as etapas de trabalho. |
 | 2 | README: instruções para rodar, decisões técnicas, limitações conhecidas e o que faria com mais tempo, uso de assistentes de código | Instruções: [Início rápido](#início-rápido). Decisões: [Decisões técnicas](#decisões-técnicas). Limitações: [Limitações conhecidas](#limitações-conhecidas) e [Com mais tempo](#com-mais-tempo). IA: [Uso de assistentes de código com IA](#uso-de-assistentes-de-código-com-ia). |
 | 3 | 3 a 5 conversas de exemplo, ao menos uma não trivial | [`examples/`](examples/): 5 conversas geradas a partir da execução real do agente, sem edição (veja [Conversas de exemplo](#conversas-de-exemplo)). As não triviais: uma consulta em tempo real atrás da verificação de identidade (02), regras aplicadas em código (03) e um caso de política escalado para uma pessoa (05). |
 
@@ -100,8 +99,8 @@ partir de `data/*.csv` (ignorado pelo git, em `var/`); mais nada precisa ser con
 **Com `make` (Linux/macOS/WSL):**
 
 ```bash
-git clone https://github.com/alexmabud/emporio-musica-agent.git
-cd emporio-musica-agent
+git clone https://github.com/alexmabud/desafios-tecnicos.git
+cd desafios-tecnicos/emporio-musica-agent
 cp .env.example .env          # depois preencha GOOGLE_API_KEY (o Gemini já é o modelo padrão)
 make install                  # venv + dependências (+ pytest e ruff)
 make ui                       # chat em Streamlit em http://localhost:8501
